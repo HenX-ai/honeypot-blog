@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Kapitel 2: Ordnung im Homelab"
+title: "Grunddienste, Wissensbasis und Backup"
 date: 2026-10-20
 ---
 
