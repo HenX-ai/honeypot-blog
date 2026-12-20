@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Kapitel 1: Ein Mini-PC zieht ein"
+title: "Ein Mini-PC zieht ein"
 date: 2026-10-10
 ---
 
